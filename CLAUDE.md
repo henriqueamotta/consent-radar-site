@@ -15,6 +15,9 @@ Site institucional da extensão Consent Radar. HTML + CSS puros, sem build, sem 
 - A declaração de Limited Use (seção 10 de `privacy.html`) é exigida pela Chrome Web Store para qualquer
   extensão que lide com dados do usuário — não só para quem usa APIs do Google. Não remover essa declaração.
 - Sem commit/push sem aprovação explícita do usuário em cada ocasião.
+- **Idioma do histórico de Git:** mensagens de commit, títulos e descrições de PR
+  são sempre em inglês (en-US), mesmo quando o conteúdo do arquivo alterado é em
+  português (ex: as páginas do site). Vale para qualquer repositório do projeto.
 
 ## Identidade visual
 

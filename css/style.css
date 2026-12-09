@@ -246,14 +246,18 @@ footer.site-footer p {
   margin: 0.25rem 0;
 }
 
-.store-badge {
+.store-link {
   display: inline-block;
-  background: var(--panel);
-  border: 1px solid var(--border);
+  background: var(--brand);
+  color: var(--on-brand);
   border-radius: var(--radius-md);
   padding: 0.6em 1.1em;
   font-weight: 600;
-  color: var(--muted);
+  text-decoration: none;
+}
+
+.store-link:hover {
+  text-decoration: underline;
 }
 
 .pro-features {
